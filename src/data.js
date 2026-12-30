@@ -1,6 +1,26 @@
-import fotoDenpasar from './proyek-denpasar.jpg'
-import fotoWarmadewa from './proyek-warmadewa.jpg'
-import fotoBuduk from './proyek-buduk.jpg'
+import fotoWisuda from './wisuda.jpg'
+import cork from './proyek/cork.webp'
+import seta from './proyek/seta.webp'
+import sensorial from './proyek/sensorial.webp'
+import jani from './proyek/jani.webp'
+import bukian from './proyek/bukian.webp'
+import denpasar from './proyek/denpasar.webp'
+import warmadewa from './proyek/warmadewa.webp'
+import zealwash from './proyek/zealwash.webp'
+import batc from './proyek/batc.webp'
+import travelfriend from './proyek/travelfriend.webp'
+import carik from './proyek/carik.webp'
+import esencia from './proyek/esencia.webp'
+import gng from './proyek/gng.webp'
+import logoEsencia from './logo/esencia.webp'
+import logoCork from './logo/cork.webp'
+import logoSeta from './logo/seta.webp'
+import logoSensorial from './logo/sensorial.webp'
+import logoJani from './logo/jani.webp'
+import logoBukian from './logo/bukian.webp'
+import logoZealwash from './logo/zealwash.webp'
+import logoBatc from './logo/batc.webp'
+import logoTravelfriend from './logo/travelfriend.webp'
 
 export const email = 'bayuwidi32@gmail.com'
 export const phone = '085739346311'
@@ -11,210 +31,240 @@ export const links = [
   { label: 'Instagram', url: 'https://www.instagram.com/bayuwidiastika32/' },
 ]
 
-export const featured = {
-  number: '103', cat: 'gov', url: '',
-  name: { id: 'website OPD Kota Denpasar', en: 'Denpasar City agency websites' },
-  kind: { id: 'Satu situs untuk tiap Organisasi Perangkat Daerah di Kota Denpasar.', en: 'One website for each regional government agency (OPD) in Denpasar City.' },
-}
-
-export const stories = [
+export const projects = [
   {
-    cat: 'gov', color: 'sky', photo: fotoDenpasar, url: '',
+    cat: 'gov', photo: denpasar, url: '', tags: ['Website', 'Portal'],
     name: { id: 'Portal Kota Denpasar', en: 'Denpasar City Portal' },
-    desc: {
-      id: 'Situs profil resmi Kota Denpasar beserta perangkat daerahnya. Informasi publik jadi mudah diakses lewat platform yang modern, responsif, dan tertata.',
-      en: 'The official profile website for Denpasar City and its government departments, providing accessible public information through a modern, responsive, and well-structured platform.',
-    },
-    alt: { id: 'Foto bersama tim di ruang Damamaya Denpasar', en: 'Group photo with the team at the Damamaya room in Denpasar' },
+    desc: { id: 'Situs profil resmi Kota Denpasar. Informasi publik jadi mudah diakses lewat platform yang modern, responsif, dan tertata.', en: 'The official profile website for Denpasar City, giving the public easy access to information on a modern, responsive platform.' },
   },
   {
-    cat: 'edu', color: 'paper', photo: fotoWarmadewa, url: '',
+    cat: 'private', photo: cork, url: '', tags: ['Website', { id: 'Restoran', en: 'Restaurant' }],
+    name: { id: 'Cork Bali Restaurant', en: 'Cork Bali Restaurant' },
+    desc: { id: 'Situs restoran bergaya tavern Prancis. Tamu bisa melihat menu dan memesan meja lewat WhatsApp.', en: 'A site for a French tavern style restaurant. Guests can see the menu and book a table through WhatsApp.' },
+  },
+  {
+    cat: 'edu', photo: warmadewa, url: '', tags: ['Website', { id: '5 situs', en: '5 sites' }],
     name: { id: 'Universitas Warmadewa', en: 'Warmadewa University' },
-    desc: {
-      id: 'Mengembangkan dan merawat situs resmi universitas dengan desain responsif, navigasi yang mudah, dan performa optimal. Termasuk situs Fakultas Kedokteran, Pascasarjana, DPPM, dan perpustakaan.',
-      en: 'Developed and maintained the official university website with responsive design, user-friendly navigation, and optimized performance. Also built sites for the Faculty of Medicine, postgraduate program, DPPM, and library.',
-    },
-    alt: { id: 'Foto bersama tim Universitas Warmadewa', en: 'Group photo with the Warmadewa University team' },
+    desc: { id: 'Situs resmi universitas, ditambah situs Fakultas Kedokteran, Pascasarjana, DPPM, dan perpustakaan.', en: 'The official university website, plus sites for the Faculty of Medicine, postgraduate program, DPPM, and library.' },
   },
   {
-    cat: 'gov', color: 'purple', photo: fotoBuduk, url: '',
-    name: { id: 'Desa Buduk, Badung', en: 'Buduk Village, Badung' },
-    desc: {
-      id: 'Merancang dan mengembangkan situs informasi desa supaya warga lebih mudah mengakses berita lokal, layanan pemerintah, dan informasi masyarakat.',
-      en: 'Designed and developed an informative village website to improve public access to local news, government services, and community information.',
-    },
-    alt: { id: 'Bayu dan rekannya bekerja dengan laptop', en: 'Bayu and a colleague working on laptops' },
+    cat: 'private', photo: sensorial, url: '', tags: ['Website', 'Company profile'],
+    name: { id: 'Sensorial Collective', en: 'Sensorial Collective' },
+    desc: { id: 'Situs profil grup hospitality yang mengelola restoran, kafe, dan hotel di Bali.', en: 'Profile website for a hospitality group running restaurants, cafes, and hotels in Bali.' },
+  },
+  {
+    cat: 'biz', photo: jani, url: '', tags: ['Website', { id: 'Dua bahasa', en: 'Bilingual' }],
+    name: { id: 'Jani Rental Bali', en: 'Jani Rental Bali' },
+    desc: { id: 'Situs sewa motor di Badung: pilihan motor, syarat sewa, blog, dan kontak langsung.', en: 'A motorbike rental site in Badung with the bike list, rental terms, a blog, and direct contact.' },
+  },
+  {
+    cat: 'gov', photo: bukian, url: '', tags: [{ id: 'Sistem informasi', en: 'Information system' }],
+    name: { id: 'Desa Bukian, Gianyar', en: 'Bukian Village, Gianyar' },
+    desc: { id: 'Situs resmi desa: berita, layanan warga, produk hukum, pengaduan, dan anggaran desa yang terbuka.', en: 'The official village site: news, resident services, regulations, complaints, and an open village budget.' },
+  },
+  {
+    cat: 'private', photo: seta, url: '', tags: ['Website', { id: 'Kopi', en: 'Coffee' }],
+    name: { id: 'Seta Coffee', en: 'Seta Coffee' },
+    desc: { id: 'Situs untuk kedai dan sangrai kopi dengan dua tempat, di Sanur dan Ubud.', en: 'A site for a coffee shop and micro-roastery with two places, in Sanur and Ubud.' },
+  },
+  {
+    cat: 'edu', photo: batc, url: '', tags: [{ id: 'Sistem akademik', en: 'Academic system' }],
+    name: { id: 'Kampus BATC Penerbangan', en: 'BATC Aviation Campus' },
+    desc: { id: 'Sistem akademik SMART BATC untuk mahasiswa, instruktur, dan staf kampus.', en: 'SMART BATC, an academic system for the campus’s students, instructors, and staff.' },
+  },
+  {
+    cat: 'biz', photo: travelfriend, url: '', tags: ['Website', 'Booking'],
+    name: { id: 'Travelfriend', en: 'Travelfriend' },
+    desc: { id: 'Situs pemesanan perjalanan: tiket fastboat, paket tur, acara, dan hotel.', en: 'A travel booking site for fastboat tickets, tour packages, events, and hotels.' },
+  },
+  {
+    cat: 'biz', photo: esencia, url: '', tags: ['Website', 'Booking'],
+    name: { id: 'Bali Esencia Spa', en: 'Bali Esencia Spa' },
+    desc: { id: 'Situs profil spa. Pengunjung bisa membuat janji lewat WhatsApp.', en: 'A spa profile site where visitors can book an appointment through WhatsApp.' },
+  },
+  {
+    cat: 'biz', photo: zealwash, url: '', tags: ['Website'],
+    name: { id: 'Zeal Wash Garage', en: 'Zeal Wash Garage' },
+    desc: { id: 'Situs untuk layanan cuci dan perawatan sepatu.', en: 'A site for a shoe cleaning and care service.' },
+  },
+  {
+    cat: 'biz', photo: carik, url: '', tags: ['E-commerce'],
+    name: { id: 'Carik Bali Agriculture', en: 'Carik Bali Agriculture' },
+    desc: { id: 'Toko online hasil panen segar dari Bali.', en: 'An online store for fresh produce from Bali.' },
+  },
+  {
+    cat: 'biz', photo: gng, url: '', tags: [{ id: 'Sistem akuntansi', en: 'Accounting system' }],
+    name: { id: 'GNG Promotion Advertising', en: 'GNG Promotion Advertising' },
+    desc: { id: 'Sistem untuk mengelola penawaran, SPK, invoice, dan termin pembayaran.', en: 'A system for managing quotations, work orders, invoices, and payment terms.' },
   },
 ]
 
-const P = (cat, id, en, kid, ken, url = '') => ({ cat, name: { id, en }, kind: { id: kid, en: ken }, url })
-export const projects = [
-  P('private', 'ITDC Nusa Dua', 'ITDC Nusa Dua', 'Website profil perusahaan', 'Company profile website'),
-  P('private', 'Berita Bali', 'Berita Bali', 'Portal berita online dengan desain bersih dan responsif', 'Online news portal with a clean, responsive design'),
-  P('gov', 'Bank BPD Bali', 'Bank BPD Bali', 'Website profil perusahaan dan sistem laporan survei digital', 'Company profile website and digital survey reporting system'),
-  P('private', 'Golo Mori Convention Center', 'Golo Mori Convention Center', 'Website profil perusahaan di Labuan Bajo', 'Company profile website in Labuan Bajo'),
-  P('edu', 'Kampus Penerbangan BATC', 'BATC Aviation Campus', 'Sistem akademik', 'Academic system'),
-  P('gov', 'Sistem informasi 5 desa lain', 'Information systems for 5 more villages', 'Cemagi, Bukian, Lokapaksa, Talibeng, dan Nyuh Tebel', 'Cemagi, Bukian, Lokapaksa, Talibeng, and Nyuh Tebel'),
-  P('private', 'Wisata Tanah Lot', 'Tanah Lot Tourism', 'Website profil', 'Company profile website'),
-  P('private', '9 media online kabupaten', '9 regency news sites', 'Website berita untuk kabupaten di Bali', 'Online news websites for regencies in Bali'),
-  P('biz', 'Carik Bali Agriculture', 'Carik Bali Agriculture', 'Sistem e-commerce', 'E-commerce system'),
-  P('edu', 'Bali BBS', 'Bali BBS', 'LMS (Learning Management System) untuk kursus', 'LMS (Learning Management System) for courses'),
-  P('biz', 'GNG Promotion Advertising', 'GNG Promotion Advertising', 'Sistem akuntansi', 'Accounting system'),
-  P('biz', 'Travelfriend', 'Travelfriend', 'Website booking perjalanan', 'Travel booking website'),
+export const clients = [
+  { name: 'Cork Bali Restaurant', logo: logoCork, dark: true },
+  { name: 'Sensorial Collective', logo: logoSensorial },
+  { name: 'Desa Bukian', logo: logoBukian, dark: true },
+  { name: 'Travelfriend', logo: logoTravelfriend, showName: true },
+  { name: 'Bali Esencia Spa', logo: logoEsencia },
+  { name: 'Jani Rental Bali', logo: logoJani },
+  { name: 'Seta Coffee', logo: logoSeta, dark: true },
+  { name: 'Zeal Wash Garage', logo: logoZealwash, showName: true },
+  { name: 'Kampus BATC Penerbangan', logo: logoBatc },
 ]
 
 export const skills = [
-  { name: { id: 'Fullstack web developer', en: 'Fullstack web developer' }, span: 7, color: 'purple' },
-  { name: { id: 'Analisis data', en: 'Data analysis' }, span: 5, color: 'sky' },
-  { name: { id: 'Problem solving', en: 'Problem solving' }, span: 5, color: 'ink' },
-  { name: { id: 'Administrasi database', en: 'Database administration' }, span: 7, color: 'sky' },
-  { name: { id: 'Manajemen proyek', en: 'Project management' }, span: 7, color: 'paper' },
-  { name: { id: 'Pengujian website', en: 'Website testing' }, span: 5, color: 'purple' },
+  { name: { id: 'Fullstack web developer', en: 'Fullstack web developer' }, color: 'purple' },
+  { name: { id: 'Administrasi database', en: 'Database administration' }, color: 'sky' },
+  { name: { id: 'Analisis data', en: 'Data analysis' }, color: 'ink' },
+  { name: { id: 'Problem solving', en: 'Problem solving' }, color: 'sky' },
+  { name: { id: 'Manajemen proyek', en: 'Project management' }, color: 'paper' },
+  { name: { id: 'Pengujian website', en: 'Website testing' }, color: 'purple' },
 ]
 
-export const jobs = [
+export const tech = [
+  { name: 'PHP', icon: 'php', color: 'purple' },
+  { name: 'Laravel', icon: 'laravel', color: 'paper' },
+  { name: 'CodeIgniter', icon: 'codeigniter', color: 'ink' },
+  { name: 'Yii', icon: 'yii', color: 'sky' },
+  { name: 'HTML', icon: 'html5', color: 'paper' },
+  { name: 'CSS', icon: 'css', color: 'purple' },
+  { name: 'JavaScript', icon: 'javascript', color: 'sky' },
+  { name: 'React', icon: 'react', color: 'ink' },
+  { name: 'Bootstrap', icon: 'bootstrap', color: 'purple' },
+  { name: 'MySQL', icon: 'mysql', color: 'sky' },
+  { name: 'Git', icon: 'git', color: 'paper' },
+  { name: 'Cloudflare', icon: 'cloudflare', color: 'ink' },
+  { name: 'Laragon', icon: 'laragon', color: 'sky' },
+]
+
+export const stops = [
   {
-    role: { id: 'Programmer Website', en: 'Website Programmer' },
-    company: 'CV. Rumah Media',
-    period: { id: 'November 2023 – Januari 2027', en: 'November 2023 – January 2027' },
-    color: 'purple',
-    desc: {
-      id: 'Bekerja jarak jauh sebagai web programmer, mengembangkan dan merawat berbagai aplikasi web dan situs. Tanggung jawab saya meliputi menulis kode yang bersih dan efisien, debugging, memperbaiki masalah, serta menambahkan fitur baru untuk meningkatkan fungsi dan pengalaman pengguna.',
-      en: 'Working remotely as a web programmer, developing and maintaining various web applications and websites. My responsibilities include writing clean and efficient code, debugging, fixing issues, and implementing new features to improve functionality and user experience.',
-    },
+    year: '2016', art: 'school', color: 'paper', period: { id: 'September 2016 – September 2019', en: 'September 2016 – September 2019' },
+    title: { id: 'SMK Wira Harapan', en: 'SMK Wira Harapan' }, place: { id: 'Rekayasa Perangkat Lunak', en: 'Software Engineering (vocational high school)' },
+    desc: { id: 'Dasar pertama saya di dunia teknologi dan pemecahan masalah.', en: 'My first foundation in technology and problem solving.' },
   },
   {
-    role: { id: 'Freelancer Website dan Manajemen Konten', en: 'Freelance Website and Content Management' },
-    company: 'RikkaMoe Project',
-    period: { id: 'April 2021 – sekarang', en: 'April 2021 – present' },
-    color: 'sky',
-    desc: {
-      id: 'Bekerja sebagai web developer lepas bersama berbagai klien dan beragam proyek web. Berpengalaman membangun solusi web khusus, memecahkan tantangan teknis, dan menghasilkan situs berkualitas sesuai kebutuhan klien.',
-      en: 'Working as a freelance web developer with various clients on diverse web projects. Experienced in building custom web solutions, solving technical challenges, and delivering high-quality websites tailored to client needs.',
-    },
+    year: '2018', art: 'computer', color: 'purple', period: { id: 'Mei 2018 – Agustus 2018', en: 'May 2018 – August 2018' },
+    title: { id: 'Magang Entri Data', en: 'Data Entry Intern' }, place: { id: 'PT. Bukaloka Indonesia', en: 'PT. Bukaloka Indonesia' },
+    desc: { id: 'Memasukkan dan mengelola data secara akurat. Di sini saya belajar teliti dan rapi mengatur pekerjaan.', en: 'Entered and managed data accurately. This is where I learned attention to detail and organization.' },
   },
   {
-    role: { id: 'IT Development', en: 'IT Development' },
-    company: 'PT. Robot Tercuan Sedunia',
-    period: { id: 'September 2019 – Maret 2021', en: 'September 2019 – March 2021' },
-    color: 'paper',
-    desc: {
-      id: 'Bekerja di departemen IT dan ikut mengembangkan serta merawat situs perusahaan. Di sini saya mendapat pengalaman berharga dalam pengembangan web, memperkuat kemampuan teknis, dan bekerja sama dengan tim untuk menghasilkan solusi digital yang efektif.',
-      en: 'Worked in the IT department, contributing to website development and maintenance. Gained valuable experience in web development, strengthened my technical skills, and collaborated with the team to deliver effective digital solutions.',
-    },
+    year: '2018', art: 'browser', color: 'sky', period: { id: 'Juni 2018 – Agustus 2018', en: 'June 2018 – August 2018' },
+    title: { id: 'Magang Pengembangan Web', en: 'Web Development Intern' }, place: { id: 'PT. Bluelake Indonesia', en: 'PT. Bluelake Indonesia' },
+    desc: { id: 'Pengalaman langsung pertama membuat web. Dari sini minat saya membangun aplikasi web tumbuh.', en: 'My first hands-on experience in web development, and where my passion for building web apps began.' },
   },
   {
-    role: { id: 'Teknisi Pemeliharaan ATM', en: 'ATM Maintenance Technician' },
-    company: 'PT. Tunas Artha Gardatama',
-    period: { id: 'April 2019 – Agustus 2019', en: 'April 2019 – August 2019' },
-    color: 'ink',
-    desc: {
-      id: 'Bertanggung jawab merawat dan memperbaiki sistem ATM untuk klien perbankan. Mengasah kemampuan memecahkan masalah, ketelitian, dan komitmen memberikan dukungan teknis yang andal.',
-      en: 'Responsible for maintaining and troubleshooting ATM systems for banking clients. Developed strong problem-solving skills, attention to detail, and a commitment to delivering reliable technical support.',
-    },
+    year: '2019', art: 'atm', color: 'ink', period: { id: 'April 2019 – Agustus 2019', en: 'April 2019 – August 2019' },
+    title: { id: 'Teknisi Pemeliharaan ATM', en: 'ATM Maintenance Technician' }, place: { id: 'PT. Tunas Artha Gardatama', en: 'PT. Tunas Artha Gardatama' },
+    desc: { id: 'Merawat dan memperbaiki sistem ATM untuk klien perbankan.', en: 'Maintained and troubleshot ATM systems for banking clients.' },
   },
   {
-    role: { id: 'Magang Pengembangan Web', en: 'Web Development Intern' },
-    company: 'PT. Bluelake Indonesia',
-    period: { id: 'Juni 2018 – Agustus 2018', en: 'June 2018 – August 2018' },
-    color: 'sky',
-    desc: {
-      id: 'Mendapat pengalaman langsung dalam pengembangan web dan praktik pengembangan perangkat lunak. Magang ini memperkuat dasar teknis saya dan menumbuhkan minat saya membangun aplikasi web.',
-      en: 'Gained hands-on experience in web development and software development practices. This internship strengthened my technical foundation and sparked my passion for building web applications.',
-    },
+    year: '2019', photo: fotoWisuda, color: 'purple', period: { id: 'September 2019 – September 2023', en: 'September 2019 – September 2023' },
+    title: { id: 'Universitas Primakara', en: 'Primakara University' }, place: { id: 'Sarjana Sistem Informasi', en: 'Bachelor of Information Systems' },
+    desc: { id: 'Kuliah sambil bekerja, sampai lulus dan diwisuda.', en: 'Studied while working, all the way to graduation.' },
+    alt: { id: 'Bayu memakai toga dan medali saat wisuda', en: 'Bayu in a graduation cap and gown with a medal' },
   },
   {
-    role: { id: 'Magang Entri Data', en: 'Data Entry Intern' },
-    company: 'PT. Bukaloka Indonesia',
-    period: { id: 'Mei 2018 – Agustus 2018', en: 'May 2018 – August 2018' },
-    color: 'purple',
-    desc: {
-      id: 'Bertanggung jawab memasukkan dan mengelola data secara akurat. Peran ini memperkuat ketelitian, akurasi, dan kemampuan mengatur pekerjaan yang masih mendukung saya sebagai developer.',
-      en: 'Responsible for entering and managing data accurately. This role strengthened my attention to detail, accuracy, and organizational skills, which continue to support my work as a developer.',
-    },
+    year: '2019', art: 'robot', color: 'sky', period: { id: 'September 2019 – Maret 2021', en: 'September 2019 – March 2021' },
+    title: { id: 'IT Development', en: 'IT Development' }, place: { id: 'PT. Robot Tercuan Sedunia', en: 'PT. Robot Tercuan Sedunia' },
+    desc: { id: 'Mengembangkan dan merawat situs perusahaan bersama tim di departemen IT.', en: 'Developed and maintained the company website with the team in the IT department.' },
+  },
+  {
+    year: '2021', art: 'rocket', color: 'paper', period: { id: 'April 2021 – sekarang', en: 'April 2021 – present' },
+    title: { id: 'Freelancer Website dan Manajemen Konten', en: 'Freelance Website and Content Management' }, place: { id: 'RikkaMoe Project', en: 'RikkaMoe Project' },
+    desc: { id: 'Membangun situs dan solusi web khusus sesuai kebutuhan berbagai klien.', en: 'Building websites and custom web solutions tailored to a range of clients.' },
+  },
+  {
+    year: '2023', art: 'house', color: 'purple', period: { id: 'November 2023 – Januari 2027', en: 'November 2023 – January 2027' },
+    title: { id: 'Programmer Website', en: 'Website Programmer' }, place: { id: 'CV. Rumah Media', en: 'CV. Rumah Media' },
+    desc: { id: 'Bekerja jarak jauh mengembangkan dan merawat aplikasi web: menulis kode, memperbaiki masalah, dan menambah fitur baru.', en: 'Working remotely to build and maintain web applications: writing code, fixing issues, and adding new features.' },
   },
 ]
 
-export const education = [
-  {
-    school: { id: 'Universitas Primakara', en: 'Primakara University' },
-    major: { id: 'Sarjana Sistem Informasi', en: 'Bachelor of Information Systems' },
-    period: { id: 'September 2019 – September 2023', en: 'September 2019 – September 2023' },
-    color: 'purple',
-  },
-  {
-    school: { id: 'SMK Wira Harapan', en: 'SMK Wira Harapan' },
-    major: { id: 'Rekayasa Perangkat Lunak', en: 'Software Engineering (vocational high school)' },
-    period: { id: 'September 2016 – September 2019', en: 'September 2016 – September 2019' },
-    color: 'sky',
-  },
+export const numbers = [
+  { value: '103', color: 'purple', title: { id: 'Website OPD Kota Denpasar', en: 'Denpasar City agency websites' }, desc: { id: 'Satu situs untuk tiap perangkat daerah.', en: 'One site for each government agency.' } },
+  { value: '150+', color: 'paper', title: { id: 'Situs dan sistem', en: 'Websites and systems' }, desc: { id: 'Untuk pemerintah, perusahaan, kampus, dan bisnis.', en: 'For government, companies, universities, and businesses.' } },
+  { value: '9', color: 'ink', title: { id: 'Media online kabupaten', en: 'Regency news sites' }, desc: { id: 'Situs berita untuk kabupaten di Bali.', en: 'News websites for regencies in Bali.' } },
+  { value: '6', color: 'sky', title: { id: 'Sistem informasi desa', en: 'Village information systems' }, desc: { id: 'Buduk, Cemagi, Bukian, Lokapaksa, Talibeng, dan Nyuh Tebel.', en: 'Buduk, Cemagi, Bukian, Lokapaksa, Talibeng, and Nyuh Tebel.' } },
+  { value: '3', color: 'purple', title: { id: 'Sertifikat', en: 'Certificates' }, list: [
+    { id: 'Google Data Analytics Professional Certificate (Coursera)', en: 'Google Data Analytics Professional Certificate (Coursera)' },
+    { id: 'Kompetensi Pengembangan Perangkat Lunak (BNSP)', en: 'Software Development Competency (BNSP, Indonesia)' },
+    { id: 'Business Intelligence Associate (Logical Operations)', en: 'Business Intelligence Associate (Logical Operations)' },
+  ] },
 ]
 
-export const certs = [
-  { name: { id: 'Google Data Analytics Professional Certificate', en: 'Google Data Analytics Professional Certificate' }, by: { id: 'Coursera', en: 'Coursera' }, color: 'sky' },
-  { name: { id: 'Sertifikat Kompetensi Pengembangan Perangkat Lunak', en: 'Software Development Competency Certificate' }, by: { id: 'BNSP (Badan Nasional Sertifikasi Profesi)', en: 'BNSP (National Professional Certification Agency of Indonesia)' }, color: 'purple' },
-  { name: { id: 'Business Intelligence Associate Certificate', en: 'Business Intelligence Associate Certificate' }, by: { id: 'Logical Operations', en: 'Logical Operations' }, color: 'ink' },
+export const services = [
+  { color: 'sky', title: { id: 'Website profil dan portal', en: 'Profile sites and portals' }, desc: { id: 'Untuk perusahaan, kampus, dan instansi pemerintah. Responsif dan mudah dinavigasi.', en: 'For companies, universities, and government. Responsive and easy to navigate.' }, like: 'Sensorial Collective, Universitas Warmadewa' },
+  { color: 'paper', title: { id: 'Sistem informasi', en: 'Information systems' }, desc: { id: 'Sistem akademik, akuntansi, kasir, laporan absensi, sampai sistem informasi desa.', en: 'Academic, accounting, point of sale, attendance reporting, and village information systems.' }, like: 'Kampus BATC, GNG Promotion, Desa Bukian' },
+  { color: 'ink', title: { id: 'Toko online, booking, dan berita', en: 'Online stores, booking, and news' }, desc: { id: 'Situs yang isinya terus bergerak: produk, pesanan, dan artikel.', en: 'Sites with content that keeps moving: products, bookings, and articles.' }, like: 'Carik Bali Agriculture, Travelfriend' },
+]
+export const steps = [
+  { id: 'Ceritakan kebutuhan Anda', en: 'Tell me what you need' },
+  { id: 'Kita sepakati fitur dan waktunya', en: 'We agree on features and timing' },
+  { id: 'Saya bangun dan uji', en: 'I build and test it' },
+  { id: 'Situs Anda tayang', en: 'Your site goes live' },
 ]
 
 export const text = {
   id: {
-    nav: { about: 'Tentang', education: 'Pendidikan', skills: 'Keahlian', work: 'Pengalaman', projects: 'Proyek', certs: 'Sertifikat', contact: 'Kontak' },
-    skip: 'Langsung ke isi',
-    menu: 'Buka menu',
-    toDark: 'Ganti ke mode gelap',
-    toLight: 'Ganti ke mode terang',
-    lead: 'Web developer dari Badung, Bali. Saya membangun situs dan aplikasi web modern dengan kode yang bersih, efisien, dan mudah dikembangkan.',
-    mail: 'Kirim email',
-    seeWork: 'Lihat proyek',
+    nav: { work: 'Proyek', journey: 'Perjalanan', hire: 'Layanan', about: 'Tentang', contact: 'Kontak' },
+    skip: 'Langsung ke isi', menu: 'Buka menu', toDark: 'Ganti ke mode gelap', toLight: 'Ganti ke mode terang',
+    soundOn: 'Nyalakan musik dan suara', soundOff: 'Matikan musik dan suara',
+    hi: 'Hai, saya Bayu, web developer dari Badung, Bali',
+    h1: ['Menyusun situs', 'balok demi', 'balok.'],
+    seeWork: 'Lihat proyek', talk: 'Ngobrol yuk', whatsapp: 'Chat WhatsApp',
+    waMessage: 'Halo Bayu, saya melihat portofolio Anda dan ingin berdiskusi.',
     rebuild: 'Bongkar dan susun lagi',
-    photoAlt: 'Foto I Gede Bayu Widiastika tersenyum, memakai kacamata dan kemeja bermotif hitam putih',
-    gradAlt: 'Bayu memakai toga dan medali saat wisuda',
-    about: 'Tentang saya',
-    aboutBody: 'Saya web developer yang berpengalaman membangun berbagai situs. Saya senang berbagi pengetahuan dan berdiskusi soal teknologi. Saya disiplin, pekerja keras, dan selalu ingin belajar hal baru. Saya terbiasa bekerja dalam tim dan berusaha memberikan hasil terbaik di setiap proyek.',
-    quote: 'Dihina-hina tidak tumbang, dipuji makasih bang',
-    education: 'Pendidikan',
-    educationNote: 'Pendidikan memberi saya dasar yang kuat dalam teknologi, pemecahan masalah, dan kebiasaan terus belajar. Setiap tahapnya saya pakai dalam pekerjaan sebagai web developer.',
-    skills: 'Keahlian',
-    work: 'Pengalaman',
-    workNote: 'Menara ini dibangun dari bawah: fondasinya dua magang di tahun 2018. Klik balok untuk membuka ceritanya.',
-    projects: 'Proyek',
-    visit: 'Buka situs',
-    projectsNote: 'Saya sudah ikut membangun lebih dari 150 situs dan sistem untuk pemerintah, perusahaan, dan kampus. Ini beberapa pilihannya.',
+    photoAlt: 'I Gede Bayu Widiastika tersenyum, memakai kacamata dan kemeja bermotif hitam putih',
+    tagline: 'Kode yang bersih, efisien, dan mudah dikembangkan.',
+    part: { about: 'Tentang', work: 'Proyek pilihan', journey: 'Perjalanan', numbers: 'Angka', hire: 'Layanan', contact: 'Kontak' },
+    quote: 'Dihina-hina tidak tumbang, dipuji makasih bang.',
+    aboutBody: 'Saya web developer yang berpengalaman membangun berbagai situs. Saya senang berbagi pengetahuan dan berdiskusi soal teknologi. Saya disiplin, pekerja keras, selalu ingin belajar hal baru, dan terbiasa bekerja dalam tim.',
+    skills: 'Balok keahlian saya', tech: 'Teknologi yang saya pakai',
+    stats: [['2018', 'Pertama kali magang web'], ['150+', 'Situs dan sistem'], ['4', 'Bidang: pemerintah, swasta, pendidikan, bisnis']],
+    clients: 'Pernah membangun untuk',
+    work: 'Proyek', workNote: 'Dipakai pemerintah, perusahaan, dan kampus di Bali.',
     cats: { all: 'Semua', gov: 'Pemerintahan', private: 'Swasta', edu: 'Pendidikan', biz: 'Bisnis' },
-    certs: 'Sertifikat',
-    contact: 'Mari bangun sesuatu',
-    contactBody: 'Punya proyek atau ingin membahas peluang baru? Hubungi saya, dengan senang hati saya akan berdiskusi dan bekerja sama.',
-    copy: 'Salin alamat',
-    copied: 'Alamat tersalin',
+    prev: 'Proyek sebelumnya', next: 'Proyek berikutnya', visit: 'Buka situs', drag: 'Geser kartunya, atau pakai tombol panah',
+    journey: 'Jalan saya sampai di sini', journeyNote: 'Delapan perhentian sejak 2016. Gulir untuk jalan.', stops: 'Perhentian',
+    numbers: 'Kalau semua baloknya dihitung', numbersNote: 'Jadinya segini.',
+    hire: 'Mau dibangunkan sesuatu?', hireNote: 'Saya mengerjakan proyek web lepas. Anda berurusan langsung dengan saya.', like: 'Contoh:',
+    steps: 'Dari obrolan sampai tayang',
+    contact: 'Mari susun yang berikutnya.', contactBody: 'Punya proyek atau ingin membahas peluang baru? Hubungi saya, dengan senang hati saya akan berdiskusi.',
+    mail: 'Kirim email', copy: 'Salin email', copied: 'Email tersalin', time: 'Waktu di tempat saya', made: 'Disusun oleh I Gede Bayu Widiastika',
+    rikka: {
+      hero: ['Halo! Aku Rikka, asisten Bayu.', 'Awas, jangan injak baloknya.', 'Klik aku lagi, aku kuat kok.', 'Aku tidak punya kaki. Aku punya semangat.'],
+      about: 'Itu moto asli Bayu, lho.', work: 'Coba geser kartunya!', journey: 'Pegangan, kita jalan!', numbers: 'Banyak juga, ya.', hire: 'Bayu siap membantu.', contact: 'Jangan malu, chat saja.',
+    },
   },
   en: {
-    nav: { about: 'About', education: 'Education', skills: 'Skills', work: 'Experience', projects: 'Projects', certs: 'Certificates', contact: 'Contact' },
-    skip: 'Skip to content',
-    menu: 'Open menu',
-    toDark: 'Switch to dark mode',
-    toLight: 'Switch to light mode',
-    lead: 'Web developer from Badung, Bali. I create modern websites and web applications with clean, efficient, and scalable code.',
-    mail: 'Send an email',
-    seeWork: 'See projects',
+    nav: { work: 'Projects', journey: 'Journey', hire: 'Services', about: 'About', contact: 'Contact' },
+    skip: 'Skip to content', menu: 'Open menu', toDark: 'Switch to dark mode', toLight: 'Switch to light mode',
+    soundOn: 'Turn music and sound on', soundOff: 'Turn music and sound off',
+    hi: 'Hi, I’m Bayu, a web developer from Badung, Bali',
+    h1: ['Building sites', 'brick by', 'brick.'],
+    seeWork: 'See projects', talk: 'Let’s talk', whatsapp: 'Chat on WhatsApp',
+    waMessage: 'Hi Bayu, I saw your portfolio and would like to talk.',
     rebuild: 'Break and rebuild',
     photoAlt: 'I Gede Bayu Widiastika smiling, wearing glasses and a black and white patterned shirt',
-    gradAlt: 'Bayu in a graduation cap and gown with a medal',
-    about: 'About me',
-    aboutBody: 'I am a web developer with experience in building various websites. I enjoy sharing knowledge and discussing technology. I am disciplined, hardworking, and always eager to learn new things. I work well in teams and strive to deliver the best results in every project.',
+    tagline: 'Clean, efficient, and scalable code.',
+    part: { about: 'About', work: 'Selected projects', journey: 'Journey', numbers: 'Numbers', hire: 'Services', contact: 'Contact' },
     quote: 'Insult me, I won’t fall. Praise me, I’ll say thanks, bro.',
-    education: 'Education',
-    educationNote: 'My education gave me a strong foundation in technology, problem solving, and continuous learning. Each stage contributes to the skills I apply as a web developer.',
-    skills: 'Skills',
-    work: 'Experience',
-    workNote: 'This tower was built from the bottom up: its foundation is two internships in 2018. Click a brick to open its story.',
-    projects: 'Projects',
-    visit: 'Open website',
-    projectsNote: 'I have helped build more than 150 websites and systems for government, companies, and universities. Here is a selection.',
+    aboutBody: 'I am a web developer with experience in building various websites. I enjoy sharing knowledge and discussing technology. I am disciplined, hardworking, always eager to learn new things, and used to working in a team.',
+    skills: 'My skill bricks', tech: 'Technologies I use',
+    stats: [['2018', 'First web internship'], ['150+', 'Websites and systems'], ['4', 'Fields: government, private, education, business']],
+    clients: 'I have built for',
+    work: 'Projects', workNote: 'Used by government, companies, and universities in Bali.',
     cats: { all: 'All', gov: 'Government', private: 'Private sector', edu: 'Education', biz: 'Business' },
-    certs: 'Certificates',
-    contact: 'Let’s build something',
-    contactBody: 'Have a project in mind or want to discuss new opportunities? Reach out, I’d be happy to connect and collaborate.',
-    copy: 'Copy address',
-    copied: 'Address copied',
+    prev: 'Previous project', next: 'Next project', visit: 'Open website', drag: 'Drag the cards, or use the arrow buttons',
+    journey: 'My road to here', journeyNote: 'Eight stops since 2016. Scroll to drive.', stops: 'Stops',
+    numbers: 'If you count all the bricks', numbersNote: 'This is what you get.',
+    hire: 'Need something built?', hireNote: 'I take on freelance web projects. You deal with me directly.', like: 'Examples:',
+    steps: 'From first chat to going live',
+    contact: 'Let’s build the next one.', contactBody: 'Have a project in mind or want to discuss new opportunities? Reach out, I’d be happy to talk.',
+    mail: 'Send an email', copy: 'Copy email', copied: 'Email copied', time: 'My local time', made: 'Built by I Gede Bayu Widiastika',
+    rikka: {
+      hero: ['Hi! I’m Rikka, Bayu’s assistant.', 'Careful, don’t step on the bricks.', 'Click me again, I can take it.', 'I have no legs. I have spirit.'],
+      about: 'That really is Bayu’s motto.', work: 'Try dragging the cards!', journey: 'Hold on, we’re driving!', numbers: 'That’s quite a lot.', hire: 'Bayu is ready to help.', contact: 'Don’t be shy, say hi.',
+    },
   },
 }
