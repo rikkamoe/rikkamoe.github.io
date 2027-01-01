@@ -182,7 +182,7 @@ export const stops = [
 
 export const numbers = [
   { value: '103', color: 'purple', title: { id: 'Website OPD Kota Denpasar', en: 'Denpasar City agency websites' }, desc: { id: 'Satu situs untuk tiap perangkat daerah.', en: 'One site for each government agency.' } },
-  { value: '150+', color: 'paper', title: { id: 'Situs dan sistem', en: 'Websites and systems' }, desc: { id: 'Untuk pemerintah, perusahaan, kampus, dan bisnis.', en: 'For government, companies, universities, and businesses.' } },
+  { value: '450+', color: 'paper', title: { id: 'Situs dan sistem', en: 'Websites and systems' }, desc: { id: 'Untuk pemerintah, perusahaan, kampus, dan bisnis.', en: 'For government, companies, universities, and businesses.' } },
   { value: '9', color: 'ink', title: { id: 'Media online kabupaten', en: 'Regency news sites' }, desc: { id: 'Situs berita untuk kabupaten di Bali.', en: 'News websites for regencies in Bali.' } },
   { value: '6', color: 'sky', title: { id: 'Sistem informasi desa', en: 'Village information systems' }, desc: { id: 'Buduk, Cemagi, Bukian, Lokapaksa, Talibeng, dan Nyuh Tebel.', en: 'Buduk, Cemagi, Bukian, Lokapaksa, Talibeng, and Nyuh Tebel.' } },
   { value: '3', color: 'purple', title: { id: 'Sertifikat', en: 'Certificates' }, list: [
@@ -220,7 +220,7 @@ export const text = {
     quote: 'Dihina-hina tidak tumbang, dipuji makasih bang.',
     aboutBody: 'Saya web developer yang berpengalaman membangun berbagai situs. Saya senang berbagi pengetahuan dan berdiskusi soal teknologi. Saya disiplin, pekerja keras, selalu ingin belajar hal baru, dan terbiasa bekerja dalam tim.',
     skills: 'Balok keahlian saya', tech: 'Teknologi yang saya pakai',
-    stats: [['2018', 'Pertama kali magang web'], ['150+', 'Situs dan sistem'], ['4', 'Bidang: pemerintah, swasta, pendidikan, bisnis']],
+    stats: [['2018', 'Pertama kali magang web'], ['450+', 'Situs dan sistem'], ['4', 'Bidang: pemerintah, swasta, pendidikan, bisnis']],
     clients: 'Pernah membangun untuk',
     work: 'Proyek', workNote: 'Dipakai pemerintah, perusahaan, dan kampus di Bali.',
     cats: { all: 'Semua', gov: 'Pemerintahan', private: 'Swasta', edu: 'Pendidikan', biz: 'Bisnis' },
@@ -251,7 +251,7 @@ export const text = {
     quote: 'Insult me, I won’t fall. Praise me, I’ll say thanks, bro.',
     aboutBody: 'I am a web developer with experience in building various websites. I enjoy sharing knowledge and discussing technology. I am disciplined, hardworking, always eager to learn new things, and used to working in a team.',
     skills: 'My skill bricks', tech: 'Technologies I use',
-    stats: [['2018', 'First web internship'], ['150+', 'Websites and systems'], ['4', 'Fields: government, private, education, business']],
+    stats: [['2018', 'First web internship'], ['450+', 'Websites and systems'], ['4', 'Fields: government, private, education, business']],
     clients: 'I have built for',
     work: 'Projects', workNote: 'Used by government, companies, and universities in Bali.',
     cats: { all: 'All', gov: 'Government', private: 'Private sector', edu: 'Education', biz: 'Business' },
